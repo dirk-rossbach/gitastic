@@ -17,15 +17,15 @@
     "@gitastic/shared": "*",
     "env-paths": "^4.0.0",
     "execa": "^10.2.1",
-    "fastify": "^5.12.7",
+    "fastify": "^5.12.10",
     "open": "^11.0.4",
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "tsup": "^9.0.0",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
